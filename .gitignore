@@ -1,0 +1,6 @@
+wp/
+.sqlite/
+data/
+shots/
+node_modules/
+config.bat
